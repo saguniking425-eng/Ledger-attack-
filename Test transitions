@@ -1,1 +1,12 @@
 
+local validate = require("transition_hold")
+
+function run_test()
+  -- Normal transaction test
+  local tx = {amount = 100, from = "A", to = "B"}
+  local success = validate(tx)
+  assert(success, "Valid tx failed")
+  print("Valid transaction test passed")
+end
+
+run_test()
