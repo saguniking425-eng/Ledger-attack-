@@ -1,0 +1,10 @@
+
+local ledger = require("ledger_setup")
+local validate = require("transition_hold")
+
+-- Test scenario
+print("Initial balance A:", ledger.get_balance("A"))
+local success, message = validate("A", "B", 100)
+print("Result:", success, message)
+
+
