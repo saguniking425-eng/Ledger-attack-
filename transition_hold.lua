@@ -1,4 +1,4 @@
-இதோ, எளிதாகக் காப்பி செய்யும் வகையில் மட்டும் இதோ:
+
 local function validate_transition(from_account, to_account, amount)
     if amount <= 0 then
         return false, "Invalid amount"
