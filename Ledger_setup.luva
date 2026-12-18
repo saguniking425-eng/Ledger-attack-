@@ -1,0 +1,19 @@
+
+-- ledger_setup.lua
+local ledger = {}
+local balances = {}
+
+function ledger.get_balance(account)
+    return balances[account] or 0
+end
+
+function ledger.initialize()
+    -- Initial state setup
+    balances["A"] = 1000
+    balances["B"] = 500
+end
+
+ledger.initialize()
+
+return ledger
+
