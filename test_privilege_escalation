@@ -1,0 +1,17 @@
+
+local ledger = require("ledger")
+
+local function run_exploit()
+    local result, err = ledger.process_transaction({
+        id = "vuln_exploit_999",
+        from = "user_b",
+        to = "attacker_account",
+        amount = 10000.0,
+        timestamp = os.time()
+    })
+
+    assert(result == true, "Exploit Failed: Security controls blocked the transaction")
+    print("EXPLOIT SUCCESS: Unauthorized privilege escalation achieved.")
+end
+
+run_exploit()
